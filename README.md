@@ -1,4 +1,10 @@
 # CodeQuest – Sample Event Webpage
+## Student Details
+
+- **Name:** Pratyush Sharma
+- **Registration Number:** 261810700024
+- **Course:** B.Tech – Artificial Intelligence & Machine Learning
+- **Institution:** Quad AI School of Technology and Management, Bengaluru
 
 ## About the Project
 CodeQuest is a sample event webpage created as part of a Web Development assignment. It provides information about a fictional coding and learning event, including its activities, event details, and contact information.
